@@ -1,5 +1,10 @@
 main:
 
+  - title: Quantum Dobrushin comparison and locality of fermionic equilibrium states
+    authors: L. Becker, H. P. Singh, and S. Teufel
+    arxiv: https://arxiv.org/abs/2611.27873
+    year: 2026
+
   - title: Lieb-Robinson bound for one-dimensional continuum fermions
     authors: M. Lemm, H. Lu, and H. P. Singh
     arxiv: https://arxiv.org/abs/2611.11655
